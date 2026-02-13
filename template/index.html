@@ -1,0 +1,83 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+
+<div class="container py-5">
+
+  <!-- Hospital Banner Image -->
+  <div class="text-center mb-4">
+    <img src="{% static 'images/doc1.jpg' %}" class="img-fluid rounded shadow" style="max-height: 450px; object-fit: cover; width: 100%;">
+  </div>
+
+  <div class="text-center mb-4">
+    <h1 class="display-5 fw-bold">Welcome to City Hospital</h1>
+    <p class="text-muted">Your Health. Our Priority.</p>
+  </div>
+
+  <div class="row justify-content-center">
+    <div class="col-md-8">
+      <p class="lead text-center">
+        City Hospital is a modern, multi-specialty healthcare institution dedicated to providing
+        compassionate and professional medical care. We combine advanced medical technology with
+        experienced doctors and a warm approach to ensure the best treatment for every patient.
+      </p>
+
+      <p class="text-center mt-3">
+        Our departments cover a wide range of medical fields, ensuring comprehensive care under one
+        roof. Whether you’re here for a routine check-up or specialized treatment, our team is
+        committed to offering high-quality service and personal attention.
+      </p>
+
+      <div class="text-center mt-4">
+        <a href="{% url 'booking' %}" class="btn btn-primary btn-lg">Book an Appointment</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+{% endblock %}
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+</head>
+<body>
+    <h1>HOME PAGE</h1> -->
+    <!-- variables---------------------------------------------------------------------------- -->
+    <!-- <h3>My Name Is {{ name }}</h3>
+    <h3>Iam {{ age }} Years Old</h3>
+    <h3>Iam Coming From {{ place }}</h3> -->
+    <!-- ---------------------------------------------------------------------------------------->
+
+    <!-- tags if,else-------------------------------------------------------------------------------------- -->
+    <!-- {% if num1 > 0 %}
+        <h4>Positive Number</h4>
+    {% elif num1 < 0 %}
+        <h4>Negative Number</h4>
+    {% else %}
+        <h4>Number Is 0</h4>
+    {% endif %} -->
+    <!-- tags if,else---------------------------------------------------------------------------------------->
+
+    <!-- forlooop--------------------------------------------------------------------------------------------------->
+    <!-- {% for f in fruits %}
+        <h2>{{ f }}
+    {% endfor %}
+ 
+</body>
+</html> -->
+
+
+<!-- ------------------------------------------------------------------------------------------------------------------>
+
+
+
